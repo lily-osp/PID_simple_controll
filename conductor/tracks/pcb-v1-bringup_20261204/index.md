@@ -18,6 +18,7 @@ verify loaded stability.
 - [Specification](./spec.md)
 - [Implementation Plan](./plan.md)
 - [Metadata](./metadata.json)
+- Ordering checklist: [PCB/V1/ORDERING.md](../../../PCB/V1/ORDERING.md)
 - `evidence/` — package hashes, order reference, test-point measurements,
   cold-start logs, photos (created during implementation)
 

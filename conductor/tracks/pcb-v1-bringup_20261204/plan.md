@@ -2,6 +2,9 @@
 
 ## Phase 1 — Frozen package and order
 
+> Checklist: [`PCB/V1/ORDERING.md`](../../../PCB/V1/ORDERING.md) — options, parts
+> split, Juyi purchase and upload sequence.
+
 - [ ] Task: Re-validate the fabrication data before uploading
   - [x] `kicad-cli pcb drc --severity-all` on `PCB/V1/bldc_esp32_driver.kicad_pcb`: 0 violations, 0 unconnected
   - [x] BOM/CPL parity: 26 BOM lines → 63 refs, 63 CPL rows, no ref in one file only

@@ -300,6 +300,9 @@ fanout corridor, and placing it in line with the FETs makes them unreachable.
 
 ## Ordering
 
+Operational checklist — options, parts split, Juyi purchase, upload steps,
+bench kit: **[ORDERING.md](ORDERING.md)**.
+
 ```bash
 ./tools/fab_package.sh --2oz     # 2 oz outer copper; drop the flag for 1 oz
 ```
