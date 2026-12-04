@@ -1,5 +1,10 @@
 # Plan — PID Runtime Stability
 
+> **Historical.** This plan was written for the ATtiny85 v1/v2/v3 and Arduino
+> Uno variants, all removed on 2026-10-31 (`396ade7`). The track closed via
+> [resolution.md](./resolution.md); checkboxes are left as the original record
+> and are not a progress indicator.
+
 ## Phase 1 — Diagnosis & Repro (Red Phase)
 
 - [ ] Task: Instrument unified debug trace

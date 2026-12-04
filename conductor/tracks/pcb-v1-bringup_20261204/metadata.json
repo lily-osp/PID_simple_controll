@@ -1,0 +1,11 @@
+{
+  "track_id": "pcb-v1-bringup_20261204",
+  "type": "feature",
+  "title": "PCB V1 — order, assembly and bring-up",
+  "status": "in_progress",
+  "created": "2026-12-04",
+  "updated": "2026-12-04",
+  "board": "PCB/V1 bldc_esp32_driver 64x98mm 4L",
+  "success_metric": "1440 ± 20 RPM over 10/10 cold starts, loaded and free-shaft",
+  "depends_on": ["pid-stability_20260830"]
+}

@@ -2,9 +2,12 @@
   "track_id": "pid-stability_20260830",
   "type": "bug",
   "title": "PID Runtime Stability — intermittent start, slow warmup, overspeed",
-  "status": "new",
+  "status": "completed",
   "created": "2026-08-30",
+  "completed": "2026-12-04",
   "platforms": ["ATtiny85 v1", "ATtiny85 v2", "ATtiny85 v3", "ESP32-C3 control", "ESP32-C3 control_ble"],
   "reference_product": "BLDC Motor PID Controller",
-  "success_metric": "100% start reliability (10/10 cold starts @1440 RPM)"
+  "success_metric": "100% start reliability (10/10 cold starts @1440 RPM)",
+  "resolution": "Hall sequence, PULSES_PER_REV and interval-based RPM measurement fixed in 8bebf64; gains re-derived. Formal 10/10 cold-start matrix not archived and carried to pcb-v1-bringup_20261204.",
+  "superseded_scope": "ATtiny85 v1-v3 and Arduino Uno removed 2026-10-31 (396ade7); ESP32-C3 only."
 }

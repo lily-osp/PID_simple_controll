@@ -352,8 +352,9 @@ The through-hole parts (C1–C5, U7, U8, RV1) are in the CPL, but JLCPCB's
 economical PCBA is SMD-only — use their through-hole option or solder those by
 hand as well.
 
-`fab/bom_jlcpcb.csv` (27 lines) and `fab/cpl_jlcpcb.csv` (65 placements) are in
-JLCPCB's upload format.
+`fab/bom_jlcpcb.csv` (27 lines: 26 parts + header) and `fab/cpl_jlcpcb.csv`
+(64 lines: 63 placements + header) are in JLCPCB's upload format. Both files
+describe the same 63 references — checked, no ref appears in one file only.
 
 **LCSC part numbers** come from `tools/lcsc_map.csv` (mapping + manufacturer part),
 each verified against live LCSC/JLCPCB stock. Only two lines remain blank, and only
